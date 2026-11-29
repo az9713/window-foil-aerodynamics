@@ -19,12 +19,12 @@ The principal model is `F = 0.5 rho U^2 A eta [K1^2/(K1^2+K2^2)] (Cp1-Cp2)`. Pos
 
 ## Privacy
 
-`synthetic-experiment.jpg` is an AI-generated illustration of the experimental configuration, not an original user photograph. The original photos and their metadata are not included. The generated JPEG is re-encoded without EXIF metadata.
+The tutorial contains no photographs, only mathematical diagrams and interactive simulations. The original user photographs and their metadata are not included. An unused AI-generated illustration remains in the repository; it is not displayed on the page.
 
 ## Files
 
 - `index.html` — responsive dark-mode tutorial and two browser-based interactive models.
-- `synthetic-experiment.jpg` — illustrative reconstruction.
+- `synthetic-experiment.jpg` — unused synthetic illustration (not displayed in the tutorial).
 - `README.md` — project documentation.
 - `.nojekyll` — serve static files without Jekyll processing.
 
