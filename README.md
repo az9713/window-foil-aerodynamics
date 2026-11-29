@@ -4,7 +4,9 @@ A mathematical exploration of why wind can press lightweight aluminum foil again
 
 ## Explore the tutorial
 
-Open `index.html` in a browser, or serve the repository with GitHub Pages. The page contains:
+**[Launch the interactive tutorial →](https://az9713.github.io/window-foil-aerodynamics/)**
+
+You can also open `index.html` locally in a browser. The page contains:
 
 - Navier–Stokes, Euler, Bernoulli and vorticity derivations, including counterexamples to naive Bernoulli reasoning.
 - Building pressure fields, streamline curvature and the pressure Poisson equation.
@@ -30,4 +32,6 @@ MathJax is loaded from a CDN to typeset equations. Numerical interactions use va
 
 ## GitHub Pages
 
-In [repository Pages settings](https://github.com/az9713/window-foil-aerodynamics/settings/pages), choose **Deploy from a branch → main → / (root)** and save. The expected site after successful deployment is [Window Foil Aerodynamics](https://az9713.github.io/window-foil-aerodynamics/).
+- Website: [Window Foil Aerodynamics](https://az9713.github.io/window-foil-aerodynamics/)
+- Deployment source: **Deploy from a branch → `main` → `/` (root)** (configured by the repository owner).
+- Updates to `main` are published by GitHub Pages after a successful deployment.
